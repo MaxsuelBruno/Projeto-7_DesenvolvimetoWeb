@@ -1,6 +1,6 @@
 ---
 
-## 📘 Projeto de Cadastro de Usuário - Desenvolvimento Web 1 (HTML)
+# 📘 Projeto de Cadastro de Usuário - Desenvolvimento Web 1 (HTML)
 
 ### 🎯 Objetivo do Conteúdo
 O objetivo deste projeto é praticar a criação de **formulários interativos** em HTML. O foco é utilizar a tag `<form>` e uma variedade de elementos de entrada de dados, como `<input>`, `<select>` e `<textarea>`, para coletar diferentes tipos de informações do usuário de forma estruturada.
